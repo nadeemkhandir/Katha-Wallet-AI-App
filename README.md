@@ -3,7 +3,7 @@
 > **Full-Stack Application powered by FastAPI (Python), React 19, TypeScript, Tailwind CSS, and Gemini 3.6 Flash AI.**
 
 ## 📌 Problem Solved & Target Audience
-In South Asia and global markets, over 85% of small shopkeepers, wholesalers, suppliers, freelancers, and households rely on physical paper notebooks ("Khata registers") or scattered messaging to record credit extended (Udhar). 
+In South Asia and global markets, over 85% of small shopkeepers, wholesalers, suppliers, freelancers, and households rely on physical paper notebooks ("Khata registers") or scattered messaging to record credit extended (Udhar).
 
 **Key Pain Points Addressed:**
 - **Lost Revenue:** Thousands of rupees/dollars are lost monthly due to misplaced paper registers or missing receipt slips.
@@ -55,3 +55,5 @@ In South Asia and global markets, over 85% of small shopkeepers, wholesalers, su
 3. **Environment Variables:**
    - Add `GEMINI_API_KEY` in Vercel Project Settings -> Environment Variables.
 4. **Deploy:** Click **Deploy**. Vercel will build the React SPA static assets and deploy the FastAPI backend serverless function using `vercel.json`.
+
+This repository is also referred to as Katha-Wallet-AI-App.
