@@ -1,0 +1,6 @@
+{
+  "name": "KhataWallet AI - Smart Digital Ledger & Expense Manager",
+  "description": "Modern digital Khata ledger, credit/udhar book, expense manager, and AI receipt scanner for small businesses and individuals. Powered by FastAPI and Gemini 3.6 Flash AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
