@@ -57,3 +57,7 @@ In South Asia and global markets, over 85% of small shopkeepers, wholesalers, su
 4. **Deploy:** Click **Deploy**. Vercel will build the React SPA static assets and deploy the FastAPI backend serverless function using `vercel.json`.
 
 This repository is also referred to as Katha-Wallet-AI-App.
+### Application Live Link:
+https://my-katha-app.vercel.app/
+
+
